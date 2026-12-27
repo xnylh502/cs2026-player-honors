@@ -1,0 +1,5 @@
+*.bat
+*.txt
+assets/players/w0nderful.webp
+.DS_Store
+Thumbs.db
